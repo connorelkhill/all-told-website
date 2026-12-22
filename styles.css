@@ -17,7 +17,7 @@
   --body: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
-.theme-july { --field: #17305c; --on-field: #fff3e0; --accent: #ff7a5c; }
+.theme-july { --field: #f6e3bf; --on-field: #17305c; --accent: #ff7a5c; }
 .theme-oktoberfest { --field: #1f5f97; --on-field: #fff6df; --accent: #ffc64a; }
 .theme-valentine { --field: #f7a9bd; --on-field: #46091f; --accent: #ff93ad; }
 
