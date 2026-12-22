@@ -4,228 +4,158 @@
   <meta charset="UTF-8">
   <title>All-Told Hot Sauce</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="All-Told Hot Sauce - honest heat, open recipes. Every bottle comes with the full recipe so you can make it at home.">
+  <meta name="description" content="Three sauces, three holidays, all told. Every bottle comes with the full recipe so you can make it at home.">
+  <meta property="og:title" content="All-Told Hot Sauce">
+  <meta property="og:description" content="Three sauces, three holidays, all told. Every bottle comes with the full recipe so you can make it at home.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://alltoldsauces.pages.dev/">
+  <meta property="og:image" content="https://alltoldsauces.pages.dev/img/social-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&amp;family=Figtree:wght@400;600;700&amp;display=swap">
   <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script src="main.js" defer></script>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
-      <div class="logo">
-        <span class="logo-mark">AT</span>
-        <span class="logo-text">All-Told Hot Sauce</span>
-      </div>
-      <nav class="nav">
-        <a href="#sauces">Sauces</a>
-        <a href="#how">How it works</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
+      <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">AT</span> All-Told Hot Sauce</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="index.html#sauces">2026 sauces</a>
+        <a href="2025.html">2025 archive</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
       </nav>
     </div>
   </header>
 
-  <main>
-
-    <!-- HERO -->
-    <section class="hero hero--new">
-      <div class="container hero-inner hero-inner--new">
-
-        <div class="hero-text hero-text--new">
-          <div class="kicker">Open recipes. Small batch. No secrets.</div>
-          <h1>Honest heat, built to be shared.</h1>
-          <p class="hero-sub">
-            Every sauce has a full recipe you can make at home. Same flavor, same method, no mystery.
-          </p>
-
-          <div class="hero-cta">
-            <a href="#sauces" class="btn-primary">Explore sauces</a>
-            <a href="#how" class="btn-ghost">How it works</a>
-          </div>
-
-          <div class="hero-metrics">
-            <div class="metric">
-              <div class="metric__num">3</div>
-              <div class="metric__label">Sauces live</div>
-            </div>
-            <div class="metric">
-              <div class="metric__num">100%</div>
-              <div class="metric__label">Open recipes</div>
-            </div>
-            <div class="metric">
-              <div class="metric__num">pH</div>
-              <div class="metric__label">Measured &amp; published</div>
-            </div>
-          </div>
+  <main id="main">
+    <section class="home-hero">
+      <div class="home-hero__text">
+        <h1>Three sauces, three holidays, all told.</h1>
+        <p>The 2026 lineup is here. Every sauce has a full recipe you can make at home. Same flavor, same method, no mystery.</p>
+        <div class="hero-cta">
+          <a href="#sauces" class="btn-primary">Explore the sauces</a>
+          <a href="2025.html" class="btn-ghost">2025 recipes</a>
         </div>
-
-        <div class="hero-visual">
-          <div class="hero-stack">
-            <div class="hero-panel">
-              <div class="hero-panel__title">Featured sauces</div>
-
-              <div class="hero-mini-grid">
-                <a class="mini-sauce" href="bayeaux-blaze.html">
-                  <div class="mini-sauce__media" aria-hidden="true">
-                    <img src="img/bayeaux-blaze-bottle.png" alt="Bayeaux Blaze bottle">
-                  </div>
-                  <div>
-                    <div class="mini-sauce__name">Bayeaux Blaze</div>
-                    <div class="mini-sauce__meta">Vinegar + garlic</div>
-                  </div>
-                </a>
-
-                <a class="mini-sauce" href="california-gold.html">
-                  <div class="mini-sauce__media" aria-hidden="true">
-                    <img src="img/california-gold-bottle.png" alt="California Gold bottle">
-                  </div>
-                  <div>
-                    <div class="mini-sauce__name">California Gold</div>
-                    <div class="mini-sauce__meta">Seasonal fruit + citrus</div>
-                  </div>
-                </a>
-
-                <a class="mini-sauce" href="fire-on-the-mountain.html">
-                  <div class="mini-sauce__media" aria-hidden="true">
-                    <img src="img/fire-mountain-bottle.png" alt="Fire on the Mountain bottle">
-                  </div>
-                  <div>
-                    <div class="mini-sauce__name">Fire on the Mountain</div>
-                    <div class="mini-sauce__meta">Dried chiles + espresso</div>
-                  </div>
-                </a>
-              </div>
-
-              <div class="hero-panel__foot">
-                Pick a sauce, read the full recipe, then make it your own.
-              </div>
-            </div>
-
-            <div class="hero-glass">
-              <div class="glass-row">
-                <div class="glass-label">What you get</div>
-                <div class="glass-pill">Exact ingredients</div>
-                <div class="glass-pill">Step-by-step method</div>
-                <div class="glass-pill">pH + fact sheet</div>
-              </div>
-            </div>
-          </div>
-        </div>
-
+        <dl class="metrics">
+          <div><dt>New sauces</dt><dd>3</dd></div>
+          <div><dt>Open recipes</dt><dd>6</dd></div>
+          <div><dt>Secrets</dt><dd>0</dd></div>
+        </dl>
+      </div>
+      <div class="lineup">
+        <a class="theme-july" href="like-its-fourth-of-july.html"><img src="img/2026/fourth-of-july-bottle.svg" width="180" height="616" alt=""><span>Like It’s Fourth of July</span></a>
+        <a class="theme-oktoberfest" href="like-its-oktoberfest.html"><img src="img/2026/oktoberfest-bottle.svg" width="180" height="616" alt=""><span>Like It’s Oktoberfest</span></a>
+        <a class="theme-valentine" href="like-its-valentines-day.html"><img src="img/2026/valentines-day-bottle.svg" width="180" height="616" alt=""><span>Like It’s Valentine’s Day</span></a>
       </div>
     </section>
 
-    <!-- SAUCES -->
-    <section id="sauces" class="section section-tight">
+    <section id="sauces" class="section">
       <div class="container">
-        <div class="section-head">
-          <div>
-            <h2>Sauces</h2>
-            <p class="section-intro">Tap a bottle to see the full recipe and technical fact sheet.</p>
-          </div>
-          <div class="section-actions">
-            <a href="#how" class="btn-ghost btn-ghost--sm">What is All-Told?</a>
-          </div>
-        </div>
-
-        <div id="sauce-grid" class="sauce-grid sauce-grid--featured">
-          <!-- JS will inject sauce logo cards here -->
+        <h2>The 2026 lineup</h2>
+        <p class="section-intro">Pick a holiday to see the full recipe, from ingredients to bottling.</p>
+        <div class="posters">
+          <a class="poster theme-july" href="like-its-fourth-of-july.html">
+            <img src="img/2026/fourth-of-july-logo.svg" width="400" height="400" alt="">
+            <div>
+              <h3>Like It’s Fourth of July</h3>
+              <p>Smoky, bright and built for the whole cookout. Roasted jalapeños and sweet red peppers meet smoked paprika and charred poblano, with fresh lime to finish. Medium heat, and good on anything off the grill.</p>
+              <ul class="facts"><li>Medium heat</li><li>Smoky and bright</li></ul>
+              <span class="poster__go">Get the recipe</span>
+            </div>
+          </a>
+          <a class="poster theme-oktoberfest" href="like-its-oktoberfest.html">
+            <img src="img/2026/oktoberfest-logo.svg" width="400" height="400" alt="">
+            <div>
+              <h3>Like It’s Oktoberfest</h3>
+              <p>A beer hall in a bottle. Roasted apple and onion, tangy sauerkraut and overnight-soaked mustard seed, warmed with nutmeg, ginger and allspice. Sweet, sharp and made for a bratwurst.</p>
+              <ul class="facts"><li>Sweet and sharp</li><li>Contains mustard</li></ul>
+              <span class="poster__go">Get the recipe</span>
+            </div>
+          </a>
+          <a class="poster theme-valentine" href="like-its-valentines-day.html">
+            <img src="img/2026/valentines-day-logo.svg" width="400" height="400" alt="">
+            <div>
+              <h3>Like It’s Valentine’s Day</h3>
+              <p>Love hurts. Strawberry, cacao and hibiscus come on sweet and pink, then the Carolina Reaper shows up. This is the hot one, with pink peppercorn and a little vanilla to soften the blow.</p>
+              <ul class="facts"><li>The hot one</li><li>Contains pink peppercorn</li></ul>
+              <span class="poster__go">Get the recipe</span>
+            </div>
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- HOW IT WORKS -->
     <section id="how" class="section section-alt">
       <div class="container">
-        <div class="section-head">
-          <div>
-            <h2>How it works</h2>
-            <p class="section-intro">A simple system for sharing sauces without gatekeeping.</p>
-          </div>
-        </div>
-
+        <h2>How it works</h2>
+        <p class="section-intro">A simple system for sharing sauces without gatekeeping.</p>
         <div class="how-grid">
-          <div class="card how-card">
-            <div class="how-icon" aria-hidden="true">1</div>
-            <h3>Choose a sauce</h3>
-            <p>Each sauce has a dedicated page with ingredients, method, and notes.</p>
-          </div>
-
-          <div class="card how-card">
-            <div class="how-icon" aria-hidden="true">2</div>
-            <h3>Cook it exactly</h3>
-            <p>We publish real measurements and a repeatable process. No guessing.</p>
-          </div>
-
-          <div class="card how-card">
-            <div class="how-icon" aria-hidden="true">3</div>
-            <h3>Make it yours</h3>
-            <p>Tweak heat, swap vinegars, experiment with fruit. The recipe is the starting point.</p>
-          </div>
+          <div><h3>Choose a sauce</h3><p>Each sauce has a dedicated page with ingredients, method, and notes.</p></div>
+          <div><h3>Cook the batch</h3><p>Real measurements and a repeatable process. Make the full batch or switch to a half, and tick off ingredients as you go.</p></div>
+          <div><h3>Make it yours</h3><p>Tweak heat, swap vinegars, experiment with fruit. The recipe is the starting point. If you change it, check the pH before you bottle.</p></div>
         </div>
       </div>
     </section>
 
-    <!-- ABOUT -->
     <section id="about" class="section">
-      <div class="container">
-        <div class="about-split">
-          <div>
-            <h2>About All-Told</h2>
-            <p class="section-intro">
-              All-Told started as a way to share homemade hot sauces with the people we care about.
-              Instead of guarding the recipes, we publish them openly so anyone can recreate the flavors in their own kitchen.
-            </p>
-            <div class="about-pills">
-              <span class="pill">Small batch</span>
-              <span class="pill">Open recipes</span>
-              <span class="pill">Clear methods</span>
-              <span class="pill">Measured pH</span>
-            </div>
-          </div>
+      <div class="container split">
+        <div>
+          <h2>About All-Told</h2>
+          <p class="section-intro">All-Told started as a way to share homemade hot sauces with the people we care about. Instead of guarding the recipes, we publish them openly so anyone can recreate the flavors in their own kitchen.</p>
+        </div>
+        <ul class="check-list">
+          <li>Full recipes published on the site</li>
+          <li>Simple ingredients, clear methods</li>
+          <li>A pH reading for each sauce</li>
+          <li>Made for home cooks, not factories</li>
+        </ul>
+      </div>
+    </section>
 
-          <div class="card about-card">
-            <h3>What makes this different</h3>
-            <ul class="check-list">
-              <li>Full recipes published on the site</li>
-              <li>Simple ingredients, clear methods</li>
-              <li>Technical fact sheet for each sauce</li>
-              <li>Made for home cooks, not factories</li>
-            </ul>
-          </div>
+    <section id="archive" class="section section-alt">
+      <div class="container">
+        <h2>From the 2025 archive</h2>
+        <p class="section-intro">Last year’s sauces, with their recipes still open.</p>
+        <div class="archive-grid">
+          <a class="archive-card" href="bayeaux-blaze.html">
+            <img src="img/bayeaux-blaze-logo.webp" width="480" height="480" loading="lazy" alt="">
+            <div><h3>Bayeaux Blaze</h3><p>Vinegar + garlic</p></div>
+          </a>
+          <a class="archive-card" href="california-gold.html">
+            <img src="img/california-gold-logo.webp" width="480" height="480" loading="lazy" alt="">
+            <div><h3>California Gold</h3><p>Seasonal fruit + citrus</p></div>
+          </a>
+          <a class="archive-card" href="fire-on-the-mountain.html">
+            <img src="img/fire-mountain-logo.webp" width="480" height="480" loading="lazy" alt="">
+            <div><h3>Fire on the Mountain</h3><p>Dried chiles + espresso</p></div>
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- CONTACT -->
-    <section id="contact" class="section section-alt">
-      <div class="container">
-        <div class="contact-card">
-          <div>
-            <h2>Contact</h2>
-            <p class="section-intro">
-              This project is mainly for friends and family. If you have feedback, new sauce ideas, or you made a recipe and loved it, we would love to hear from you.
-            </p>
-          </div>
-
-          <div class="contact-action">
-            <a class="btn-primary" href="mailto:celkhill14@gmail.com">Email us</a>
-            <div class="contact-sub">
-              <a href="mailto:celkhill14@gmail.com">celkhill14@gmail.com</a>
-            </div>
-          </div>
+    <section id="contact" class="section">
+      <div class="container split">
+        <div>
+          <h2>Contact</h2>
+          <p class="section-intro">This project is mainly for friends and family. If you have feedback, new sauce ideas, or you made a recipe and loved it, we would love to hear from you.</p>
         </div>
+        <div><a class="btn-primary" href="mailto:celkhill14@gmail.com">Email us</a><p style="margin-top: 0.75rem"><a href="mailto:celkhill14@gmail.com">celkhill14@gmail.com</a></p></div>
       </div>
     </section>
-
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>All-Told Hot Sauce</span>
-      <span class="footer-sub">Honest heat, shared recipes.</span>
+      <span>All-Told Hot Sauce. Honest heat, shared recipes.</span>
+      <span><a href="index.html#sauces">2026 sauces</a> · <a href="2025.html">2025 archive</a></span>
     </div>
   </footer>
-
-  <script src="sauces.js"></script>
-  <script src="main.js"></script>
 </body>
 </html>
