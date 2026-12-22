@@ -17,9 +17,9 @@
   --body: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
-.theme-july { --scene: url("img/2026/fourth-of-july-scene.svg"); --field: #f6e3bf; --on-field: #17305c; --accent: #ff7a5c; }
-.theme-oktoberfest { --scene: url("img/2026/oktoberfest-scene.svg"); --field: #1f5f97; --on-field: #fff6df; --accent: #ffc64a; }
-.theme-valentine { --scene: url("img/2026/valentines-day-scene.svg"); --field: #f7a9bd; --on-field: #46091f; --accent: #ff93ad; }
+.theme-july { --scene: url("img/2026/fourth-of-july-scene.svg?v=2026-12-21"); --field: #f6e3bf; --on-field: #17305c; --accent: #ff7a5c; }
+.theme-oktoberfest { --scene: url("img/2026/oktoberfest-scene.svg?v=2026-12-21"); --field: #1f5f97; --on-field: #fff6df; --accent: #ffc64a; }
+.theme-valentine { --scene: url("img/2026/valentines-day-scene.svg?v=2026-12-21"); --field: #f7a9bd; --on-field: #46091f; --accent: #ff93ad; }
 
 * { box-sizing: border-box; margin: 0; min-width: 0; }
 
@@ -89,10 +89,11 @@ p { text-wrap: pretty; }
 
 .lineup { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); min-height: min(640px, 80vh); }
 .lineup a {
-  background: var(--field) var(--scene) center 35% / 100% auto no-repeat; color: var(--on-field); text-decoration: none;
+  background: var(--field); position: relative; isolation: isolate; color: var(--on-field); text-decoration: none;
   display: flex; flex-direction: column; justify-content: flex-end; align-items: center;
   padding: 1.75rem 0.75rem 1.5rem; gap: 1.1rem; text-align: center;
 }
+.lineup a::before { content: ""; position: absolute; inset: 0 0 6rem; z-index: -1; background: var(--scene) center 60% / contain no-repeat; }
 .lineup img { height: clamp(250px, 34vw, 440px); width: auto; transition: transform 0.2s ease-out; }
 .lineup a:hover img { transform: translateY(-8px) rotate(-2deg); }
 .lineup a:focus-visible { outline-offset: -6px; outline-color: currentColor; }
@@ -101,6 +102,7 @@ p { text-wrap: pretty; }
 @media (max-width: 900px) {
   .home-hero { grid-template-columns: minmax(0, 1fr); }
   .lineup { min-height: 0; }
+  .lineup img { height: clamp(250px, 46vw, 400px); }
 }
 @media (max-width: 520px) { .lineup span { min-height: 3.75em; } }
 
