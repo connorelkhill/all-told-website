@@ -17,14 +17,3 @@ if (toggle && nav) {
     }
   });
 }
-
-// Full or half batch: each amount carries its halved text in data-half
-const amounts = document.querySelectorAll("[data-half]");
-amounts.forEach((el) => { el.dataset.full = el.textContent; });
-const batchButtons = document.querySelectorAll(".batch button");
-batchButtons.forEach((button) => {
-  button.addEventListener("click", () => {
-    amounts.forEach((el) => { el.textContent = el.dataset[button.dataset.size]; });
-    batchButtons.forEach((b) => b.setAttribute("aria-pressed", String(b === button)));
-  });
-});
